@@ -51,3 +51,4 @@ For `/auth/login`, Swagger uses OAuth2 password form fields: `username` is your 
 - Every user's records are isolated by their account.
 - Use a strong `SECRET_KEY` and environment variables before deploying publicly.
 - This starter project uses SQLite for simple local setup. Do not expose the development server directly to the public internet.
+- https://spendwise-6i4m.onrender.com
